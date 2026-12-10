@@ -1,4 +1,4 @@
-﻿# Architecture Record · Day 26 · Track 3
+# Architecture Record · Day 24 · Track 3
 
 ## 1. System overview
 
